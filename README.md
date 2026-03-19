@@ -1,17 +1,19 @@
-# Ejemplo Laberinto con algoritmo A*
+# Ejemplo: Laberinto con algoritmo A*
 
 ## Resumen 
 
-Este programa usa pygame para demostrar como funciona el algoritmo de bùsqueda informada.
+Este programa usa Pygame para demostrar cómo funciona el algoritmo de búsqueda informada.
 
-## Ejecutar el còdigo 
+## Ejecutar el código 
 
-**Prerequisitos**
+**Prerrequisitos**
 Python >= 3.12
 pygame installed 
 
-**Ejecuciòn**
+**Ejecución**
 python maze.py
+
+
 
 
 
